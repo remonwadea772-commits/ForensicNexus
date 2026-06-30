@@ -1,0 +1,36 @@
+# AI models
+# models folder will be uploaded with the project
+
+# Frontend
+Forensic/Forensic/code - Copy/node_modules/
+Forensic/Forensic/code - Copy/.next/
+Forensic/Forensic/code - Copy/.vs/
+Forensic/Forensic/code - Copy/.env.local
+Forensic/Forensic/code - Copy/.env*
+
+# Backend
+Forensic/Forensic/ForensicNexusAPI/bin/
+Forensic/Forensic/ForensicNexusAPI/obj/
+Forensic/Forensic/ForensicNexusAPI/.vs/
+Forensic/Forensic/ForensicNexusAPI/*.user
+Forensic/Forensic/ForensicNexusAPI/*.suo
+Forensic/Forensic/ForensicNexusAPI/appsettings.Development.json
+
+# Python tool
+Forensic/Forensic/python_tool/__pycache__/
+Forensic/Forensic/python_tool/*.pyc
+Forensic/Forensic/python_tool/.venv/
+Forensic/Forensic/python_tool/venv/
+Forensic/Forensic/python_tool/env/
+Forensic/Forensic/python_tool/.env
+Forensic/Forensic/python_tool/baseline.json
+Forensic/Forensic/python_tool/quarantine/
+Forensic/Forensic/python_tool/reports/
+Forensic/Forensic/python_tool/logs/
+
+# General
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.dbmodels/*.gguf

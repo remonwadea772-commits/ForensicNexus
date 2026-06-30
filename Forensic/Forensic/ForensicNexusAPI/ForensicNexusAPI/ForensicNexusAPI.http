@@ -1,0 +1,6 @@
+@ForensicNexusAPI_HostAddress = http://localhost:5008
+
+GET {{ForensicNexusAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
